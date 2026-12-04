@@ -91,6 +91,8 @@ dependencies {
   implementation(platform(libs.androidx.compose.bom))
   implementation(platform(libs.firebase.bom))
   implementation("androidx.webkit:webkit:1.18.0")
+  // Keep FragmentActivity/Activity Result API compatibility checks satisfied for release lint.
+  implementation("androidx.fragment:fragment:1.8.5")
   implementation(libs.androidx.activity.compose)
   implementation(libs.androidx.compose.material.icons.core)
   implementation(libs.androidx.compose.material.icons.extended)
