@@ -463,7 +463,15 @@ export const WebsiteLanding: React.FC<WebsiteLandingProps> = ({
           <Lock className="w-3.5 h-3.5 text-[#6B1D2F] dark:text-[#D4AF5A]" />
           <span>{copy.privacyNotice}</span>
         </div>
-        <div>© {new Date().getFullYear()} Saathiya · Modern Luxury Wedding Communities</div>
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <span>© {new Date().getFullYear()} Saathiya · Modern Luxury Wedding Communities</span>
+          <a href="/privacy-policy.html" className="underline hover:text-[#6B1D2F] dark:hover:text-[#D4AF5A]">
+            Privacy Policy
+          </a>
+          <a href="mailto:nealaringale@gmail.com" className="underline hover:text-[#6B1D2F] dark:hover:text-[#D4AF5A]">
+            Contact Support
+          </a>
+        </div>
       </footer>
     </div>
   );
