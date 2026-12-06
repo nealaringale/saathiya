@@ -512,8 +512,14 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   className="mt-0.5 accent-[#6B1D2F]"
                 />
                 <span>
-                  I accept the Saathiya Terms &amp; Conditions and Privacy Policy (opt-in matchmaking
-                  only).
+                  I accept the Saathiya Terms &amp; Conditions and{' '}
+                  <a
+                    href="/privacy-policy.html"
+                    className="underline font-medium text-[#6B1D2F] dark:text-[#D4AF5A]"
+                  >
+                    Privacy Policy
+                  </a>{' '}
+                  (opt-in matchmaking only).
                 </span>
               </label>
             </div>
