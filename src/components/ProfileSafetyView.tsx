@@ -598,6 +598,12 @@ export const ProfileSafetyView: React.FC<ProfileSafetyViewProps> = ({
                 <ShieldCheck className="w-4 h-4" />
                 Account Safety &amp; Data Deletion
               </div>
+              <p className="text-[#6E535B] dark:text-[#C7B3B8]">
+                You can also submit a deletion request if you cannot access your account.
+                <a href="/delete-account.html" className="ml-1 underline font-medium text-[#6B1D2F] dark:text-[#D4AF5A]">
+                  Account deletion instructions
+                </a>
+              </p>
               <div className="flex flex-wrap gap-2">
                 <button
                   type="button"
