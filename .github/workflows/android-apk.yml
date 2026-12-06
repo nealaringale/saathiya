@@ -1,4 +1,5 @@
 name: Build Saathiya Android APK and AAB
+# Play Store application ID is configured as com.meridian.saathiya in app/build.gradle.kts.
 # Trigger a fresh signed release build after configuring the upload keystore secrets.
 
 on:
