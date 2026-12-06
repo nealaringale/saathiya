@@ -12,6 +12,7 @@ on:
       - "README.md"
       - "app/**"
       - "src/**"
+      - "public/**"
       - "package.json"
       - "package-lock.json"
       - "index.html"
